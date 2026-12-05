@@ -16,3 +16,4 @@ config.yaml
 CLAUDE.md
 GLOSSARY.md
 docs/
+.claude/
